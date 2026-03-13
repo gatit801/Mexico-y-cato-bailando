@@ -23,7 +23,7 @@ console.log("se esta ejecutando")
 
 function gotPoses(results){
 if(results.length > 0){
-  //console.log(results)
+  console.log(results)
   noseX = (results[0].pose.nose.x+24)
   noseY = (results[0].pose.nose.y-9)
 }
@@ -33,4 +33,5 @@ if(results.length > 0){
 function draw() {
   image(video ,0, 0, 380, 300)
   image(clown_nose,noseX,noseY, 30,30)
+
 }
